@@ -753,13 +753,13 @@ vf:note a                   owl:DatatypeProperty ;
         rdfs:subPropertyOf  skos:note ;
         rdfs:label          "note"@en ;
         rdfs:domain         [ owl:unionOf (
+                                vf:Action
                                 vf:Agent
                                 vf:Agreement
                                 vf:Claim
                                 vf:Commitment
                                 vf:EconomicEvent
                                 vf:EconomicResource
-                                vf:ExternalLink
                                 vf:Intent
                                 vf:Plan
                                 vf:Process
