@@ -212,7 +212,7 @@ pycode {
 
   <div id="content">
     <div id="pylode">
-    <p>It is a formatted version of the vocabulary as defined in the RDF turtle file system of record, excluding the Named Individuals, the Classes needed to manage those, and the "layer" definitions. In other words, this includes the base ontological Classes and Properties for building with Valueflows.</p>
+    <p>It is a formatted version of the vocabulary as defined in the RDF turtle file system of record, excluding the Named Individuals and the Classes needed to manage those. In other words, this includes the base ontological Classes and Properties for building with Valueflows.</p>
       <p> Generated with:
         <a href="https://github.com/rdflib/pyLODE">
           <span id="p">p</span>
@@ -4537,7 +4537,7 @@ pycode {
         </div>
         <div class="property entity" id="resourceclassifiedas">
           <h3>resource classified as
-            <sup class="sup-op" title="OWL Object Property">op</sup>
+            <sup class="sup-op" title="OWL Datatype Property">op</sup>
           </h3>
           <table>
             <tr>
@@ -4600,7 +4600,7 @@ pycode {
         </div>
         <div class="property entity" id="resourceConformsTo">
           <h3>resource conforms to
-            <sup class="sup-op" title="OWL Object Property">op</sup>
+            <sup class="sup-op" title="OWL Datatype Property">op</sup>
           </h3>
           <table>
             <tr>
@@ -6277,7 +6277,7 @@ pycode {
               </th>
               <td>
                 <span>
-                  <a href="#RecipeFlow">Recipe Flow</a>
+                  <a href="#Action">Action</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
                 <span class="cardinality">or</span>
@@ -6327,7 +6327,7 @@ pycode {
                 </span>
                 <span class="cardinality">or</span>
                 <span>
-                  <a href="#Claim">vf:Claim</a>
+                  <a href="#Claim">Claim</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
                 <span class="cardinality">or</span>
@@ -6343,11 +6343,6 @@ pycode {
                 <span class="cardinality">or</span>
                 <span>
                   <a href="#Recipe">Recipe</a>
-                  <sup class="sup-c" title="OWL/RDFS Class">c</sup>
-                </span>
-                <span class="cardinality">or</span>
-                <span>
-                  <a href="#ExternalLink">vf:ExternalLink</a>
                   <sup class="sup-c" title="OWL/RDFS Class">c</sup>
                 </span>
                 <span class="cardinality">or</span>
