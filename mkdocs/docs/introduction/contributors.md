@@ -19,6 +19,7 @@
 ### Use cases, tools, and helpful discussion... and let's not forget the logo!
 
 * Jon Richter
+* Elio Qoshi
 * Steve Bosserman
 * Greg Cassel
 * Connor Turland
@@ -28,7 +29,7 @@
 * Tiberius Brastaviceanu
 * Johannes Winter
 * Leanne Ussher
-* Elio Qoshi
+* Steph Swierenga
 
 ### REA assistance and inspiration
 
