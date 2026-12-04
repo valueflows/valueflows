@@ -22,6 +22,8 @@
 
 [A semantic model for Internet supply chain collaboration (Haugen and McCarthy 2000)](../linked-docs/REA_+A+Semantic+Model+for+Internet+Supply+Chain+Collaboration_2000.pdf){target="_blank"} a little dated and most of the internal links are broken, but still useful
 
+[How the signals used by capitalist supply chains could serve a mutual coordination economy (P2PF blog, Haugen, 2016)](https://blog.p2pfoundation.net/how-the-signals-used-by-capitalist-supply-chains-could-serve-a-mutual-coordination-economy/){target="_blank"}
+
 **ISO Accounting and Economic Ontology based on REA:**
 
 International Standards Organization, [“ISO 15944-4: Information Technology – Business Operational View – Part 4: Business Transaction Scenarios – Accounting and Economic Ontology,” Second Version of International Standard, The International Organization for Standards (ISO), Geneva, Switzerland, April 2015](https://standards.iso.org/ittf/PubliclyAvailableStandards/){target="_blank"}.  (Link connects reader to request for free copy of certain ISO standards; reader then chooses to ask for 15944-4-2015.)
