@@ -1,3 +1,8 @@
+## 1.1.0 (Decenber 2026)
+
+- Minor fixes to the doc and ttl
+- Added note to Action, part of clarifying the syntax above
+
 ## 1.0.0 (February 2026)
 
 - Fix unitBased domain (breaking)
