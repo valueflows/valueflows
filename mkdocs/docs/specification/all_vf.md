@@ -3087,7 +3087,7 @@ pycode {
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>This plan is the way this commitment or intent will be realized.</p></td>
+              <td><p>This plan is the way this commitment will be realized.</p></td>
             </tr>
             <tr>
               <th>
@@ -4870,7 +4870,7 @@ pycode {
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>The required stage of the desired input economic resource. References the ProcessSpecification of the last process the economic resource went through.</p></td>
+              <td><p>The required stage of the desired input economic resource. On an economic resource, it is the current stage of the resource itself, from the process specification of the most recent process.</p></td>
             </tr>
             <tr>
               <th>

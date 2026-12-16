@@ -542,7 +542,7 @@ vf:independentDemandOf
         rdfs:domain         vf:Commitment ;
         owl:maxCardinality  1 ;
         vs:term_status      "stable" ;
-        rdfs:comment        "This plan is the way this commitment or intent will be realized."@en ;
+        rdfs:comment        "This plan is the way this commitment will be realized."@en ;
         .
 
 vf:hasIndependentDemand
