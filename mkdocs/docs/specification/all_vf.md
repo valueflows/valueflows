@@ -5,7 +5,7 @@ hide:
 
 # Formatted specification
 
-*This page is normative.*
+*This page is non-normative.*
 
 
 

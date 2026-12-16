@@ -1198,7 +1198,7 @@ vf:stage
         rdfs:range          vf:ProcessSpecification ;
         owl:maxCardinality  1 ;
         vs:term_status      "stable" ;
-        rdfs:comment        "The required stage of the desired input economic resource. References the ProcessSpecification of the last process the economic resource went through."@en ;
+        rdfs:comment        "The required stage of the desired input economic resource. On an economic resource, it is the current stage of the resource itself, from the process specification of the most recent process."@en ;
         .
 
 vf:state

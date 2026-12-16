@@ -10,13 +10,12 @@ We have tried to make this vocabulary as technology-agnostic as possible, as it 
 
 *This section is normative.*
 
-* The "system of record" (authoritative data source) is this **[linked open data turtle (ttl) file](https://codeberg.org/valueflows/pages/src/branch/main/assets/all_vf.TTL){target="_blank"}**.
+* The "system of record" (authoritative data source) is this **[linked open data turtle (ttl) file](../assets/all_vf.TTL){target="_blank"}**.
 
 * The preferred namespace prefix is "vf".  The linked open data namespace base URI is `https://w3id.org/valueflows/ont/vf#`, supporting the following formats.
 
     * https://w3id.org/valueflows/ont/vf.ttl
     * https://w3id.org/valueflows/ont/vf.html
-    * https://w3id.org/valueflows/ont/vf.jsonld
     * https://w3id.org/valueflows/ont/vf.xml
     * https://w3id.org/valueflows/ont/vf.rdf
     * https://w3id.org/valueflows/ont/vf.owl
@@ -26,8 +25,6 @@ We have tried to make this vocabulary as technology-agnostic as possible, as it 
 
 * A more readable **[formatted text version of the vocabulary](all_vf.md)** is included.  This version intentionally                         does not include the named individuals, domain unions, and other rdf constructs that are found in the turtle file but do not contribute to understanding of the classes and properties of the ontology itself.
 
-* A generated **[json-ld context file](all_vf.jsonld){target="_blank"}** is also included.  It reflects the complete turtle file.
-
 ## Visualization of the specification
 
 *This section is non-normative.*
@@ -36,3 +33,14 @@ We have tried to make this vocabulary as technology-agnostic as possible, as it 
 
 * For easier visualization along with textual explanation of subject area parts of the model, a **[diagram explanation page](model-text.md)** is also included.
 
+## Other formats
+
+*This section is non-normative.*
+
+These formats are correct as far as we know, but are generated and not thoroughly validated at this time.
+
+* A **[LinkML file](valueflows.yaml){target="_blank"}** is generated with [this custom translator](https://codeberg.org/valueflows/vf-linkml) from the turtle file, and is used to generate the following.
+
+* A generated **[json-ld context file](all_vf_context.jsonld){target="_blank"}** is included.  It reflects the complete turtle file.
+
+* A generated **[json-schema](all_vf.json){target="_blank"}** version is included.  It reflects the complete turtle file.
