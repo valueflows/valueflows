@@ -552,7 +552,7 @@ vf:hasIndependentDemand
         rdfs:range          vf:Commitment  ;
         rdfs:domain         vf:Plan ;
         vs:term_status      "stable" ;
-        rdfs:comment        "The commitments and/or intents which this plan was created to deliver on."@en ;
+        rdfs:comment        "The commitments which this plan was created to deliver on."@en ;
         .
 
 vf:resourceInventoriedAs

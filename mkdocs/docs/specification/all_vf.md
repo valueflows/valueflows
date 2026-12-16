@@ -2813,7 +2813,7 @@ pycode {
               <th>
                 <a class="hover_property" href="http://purl.org/dc/terms/description" title="An account of the resource. Defined in DCMI Metadata Terms">Description</a>
               </th>
-              <td><p>The commitments and/or intents which this plan was created to deliver on.</p></td>
+              <td><p>The commitments which this plan was created to deliver on.</p></td>
             </tr>
             <tr>
               <th>
