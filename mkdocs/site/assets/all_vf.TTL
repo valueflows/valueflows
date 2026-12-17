@@ -542,7 +542,7 @@ vf:independentDemandOf
         rdfs:domain         vf:Commitment ;
         owl:maxCardinality  1 ;
         vs:term_status      "stable" ;
-        rdfs:comment        "This plan is the way this commitment or intent will be realized."@en ;
+        rdfs:comment        "This plan is the way this commitment will be realized."@en ;
         .
 
 vf:hasIndependentDemand
@@ -552,7 +552,7 @@ vf:hasIndependentDemand
         rdfs:range          vf:Commitment  ;
         rdfs:domain         vf:Plan ;
         vs:term_status      "stable" ;
-        rdfs:comment        "The commitments and/or intents which this plan was created to deliver on."@en ;
+        rdfs:comment        "The commitments which this plan was created to deliver on."@en ;
         .
 
 vf:resourceInventoriedAs
@@ -1198,7 +1198,7 @@ vf:stage
         rdfs:range          vf:ProcessSpecification ;
         owl:maxCardinality  1 ;
         vs:term_status      "stable" ;
-        rdfs:comment        "The required stage of the desired input economic resource. References the ProcessSpecification of the last process the economic resource went through."@en ;
+        rdfs:comment        "The required stage of the desired input economic resource. On an economic resource, it is the current stage of the resource itself, from the process specification of the most recent process."@en ;
         .
 
 vf:state
