@@ -661,6 +661,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#other-formats" class="md-nav__link">
+    <span class="md-ellipsis">
+      Other formats
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1862,6 +1871,15 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#other-formats" class="md-nav__link">
+    <span class="md-ellipsis">
+      Other formats
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1885,14 +1903,13 @@
 <p><em>This section is normative.</em></p>
 <ul>
 <li>
-<p>The "system of record" (authoritative data source) is this <strong><a href="https://codeberg.org/valueflows/pages/src/branch/main/assets/all_vf.TTL" target="_blank">linked open data turtle (ttl) file</a></strong>.</p>
+<p>The "system of record" (authoritative data source) is this <strong><a href="../../assets/all_vf.TTL" target="_blank">linked open data turtle (ttl) file</a></strong>.</p>
 </li>
 <li>
 <p>The preferred namespace prefix is "vf".  The linked open data namespace base URI is <code>https://w3id.org/valueflows/ont/vf#</code>, supporting the following formats.</p>
 <ul>
 <li>https://w3id.org/valueflows/ont/vf.ttl</li>
 <li>https://w3id.org/valueflows/ont/vf.html</li>
-<li>https://w3id.org/valueflows/ont/vf.jsonld</li>
 <li>https://w3id.org/valueflows/ont/vf.xml</li>
 <li>https://w3id.org/valueflows/ont/vf.rdf</li>
 <li>https://w3id.org/valueflows/ont/vf.owl</li>
@@ -1904,9 +1921,6 @@
 <li>
 <p>A more readable <strong><a href="../all_vf/">formatted text version of the vocabulary</a></strong> is included.  This version intentionally                         does not include the named individuals, domain unions, and other rdf constructs that are found in the turtle file but do not contribute to understanding of the classes and properties of the ontology itself.</p>
 </li>
-<li>
-<p>A generated <strong><a href="../all_vf.jsonld" target="_blank">json-ld context file</a></strong> is also included.  It reflects the complete turtle file.</p>
-</li>
 </ul>
 <h2 id="visualization-of-the-specification">Visualization of the specification</h2>
 <p><em>This section is non-normative.</em></p>
@@ -1916,6 +1930,20 @@
 </li>
 <li>
 <p>For easier visualization along with textual explanation of subject area parts of the model, a <strong><a href="../model-text/">diagram explanation page</a></strong> is also included.</p>
+</li>
+</ul>
+<h2 id="other-formats">Other formats</h2>
+<p><em>This section is non-normative.</em></p>
+<p>These formats are correct as far as we know, but are generated and not thoroughly validated at this time.</p>
+<ul>
+<li>
+<p>A <strong><a href="../valueflows.yaml" target="_blank">LinkML file</a></strong> is generated with <a href="https://codeberg.org/valueflows/vf-linkml">this custom translator</a> from the turtle file, and is used to generate the following.</p>
+</li>
+<li>
+<p>A generated <strong><a href="../all_vf_context.jsonld" target="_blank">json-ld context file</a></strong> is included.  It reflects the complete turtle file.</p>
+</li>
+<li>
+<p>A generated <strong><a href="../all_vf.json" target="_blank">json-schema</a></strong> version is included.  It reflects the complete turtle file.</p>
 </li>
 </ul>
 
